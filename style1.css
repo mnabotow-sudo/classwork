@@ -303,3 +303,139 @@ body {
 .btn-outline:hover {
     background-color: #ffca42;
 }
+
+.author-section {
+  padding: 100px 20px;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 80px;
+}
+
+.author-photo-box {
+  position: relative;
+  width: 525px;
+  height: 620px;
+  flex-shrink: 0;
+}
+
+.author-frame {
+  position: absolute;
+  top: 25px;
+  left: 25px;
+  width: 100%;
+  height: 100%;
+  border: 10px solid #ffca42;
+  z-index: 1;
+}
+
+.author-img {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  z-index: 2;
+}
+.author-content {
+  max-width: 560px;
+}
+
+.author-title {
+  font-family: 'Cardo', serif;
+  font-size: 42px;
+  font-weight: 700;
+  color: #1b3764;
+  margin-bottom: 18px;
+}
+
+.yellow-line {
+  width: 50px;
+  height: 3px;
+  background-color: #ffca42;
+  margin-bottom: 28px;
+}
+
+.author-text {
+  font-size: 18px;
+  line-height: 1.7;
+  color: #969aa0;
+  margin-bottom: 36px;
+}
+
+.author-stats {
+  display: flex;
+  align-items: center;
+  margin-bottom: 45px;
+}
+
+.stat-item {
+  padding: 0 36px;
+  border-right: 1px solid #ffca42;
+}
+
+.stat-item:first-child {
+  padding-left: 0;
+}
+
+.stat-item:last-child {
+  border-right: none;
+  padding-right: 0;
+}
+
+.stat-number {
+  display: block;
+  font-family: 'Cardo', serif;
+  font-size: 52px;
+  font-weight: 700;
+  color: #1b3764;
+  line-height: 1.1;
+  margin-bottom: 6px;
+}
+
+.stat-label {
+  font-size: 16px;
+  color: #969aa0;
+}
+
+.contact-card {
+  display: inline-flex;
+  align-items: center;
+  gap: 32px;
+  background-color: #1b3764;
+  padding: 16px 32px 16px 16px;
+}
+
+.qr-box {
+  width: 118px;
+  height: 118px;
+  background-color: #ffffff;
+  padding: 6px;
+  flex-shrink: 0;
+}
+
+.qr-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.contact-name {
+  font-family: 'Cardo', serif;
+  font-size: 22px;
+  font-weight: 700;
+  color: #ffca42;
+  margin-bottom: 10px;
+}
+
+.contact-detail {
+  font-size: 16px;
+  color: #b4c7e7;
+  line-height: 1.6;
+}
