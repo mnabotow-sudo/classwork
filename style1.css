@@ -1144,3 +1144,111 @@ body {
     width: 100%;
   }
 }
+
+.footer-box {
+  background-color: #1B3764;
+  color: #ffffff;
+  width: 100%;
+  padding: 50px 60px 25px;
+}
+
+.footer-columns {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding-bottom: 40px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.logo-icon {
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+  border: 1px dashed rgba(255, 255, 255, 0.6); 
+}
+.socials {
+  display: flex;
+  gap: 8px;
+}
+
+.social-link {
+  width: 34px;
+  height: 34px;
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  color: #ffffff;
+}
+
+.social-link img {
+  width: 16px;
+  height: 16px;
+  object-fit: contain;
+}
+
+.col-links h3,
+.col-contact h3 {
+  font-family: Georgia, serif;
+  font-size: 18px;
+  font-weight: normal;
+  margin-bottom: 16px;
+}
+
+.col-links ul {
+  list-style: none;
+}
+
+.col-links li {
+  margin-bottom: 10px;
+}
+
+.col-links a {
+  color: #e6f2f9;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.col-links a:hover {
+  color: #ffffff;
+}
+
+.col-contact {
+  max-width: 280px;
+}
+
+.contact-row {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 12px;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.contact-label {
+  min-width: 68px;
+  font-weight: bold;
+}
+
+.contact-text {
+  color: #e6f2f9;
+}
+
+.footer-bottom {
+  text-align: center;
+  padding-top: 20px;
+  font-size: 13px;
+  color: #e6f2f9;
+}
